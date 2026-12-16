@@ -38,12 +38,12 @@
         "dev": "npm run build && npm test"
     },
     "dependencies": {
-        "livekit-server-sdk": "^2.0.0"
+        "livekit-server-sdk": "^2.20.2"
     },
     "devDependencies": {
         "@spacebarchat/spacebar-webrtc-types": "^1.0.1",
         "@types/jest": "^30.0.0",
-        "@types/node": "^20.17.1",
+        "@types/node": "^26.6.12",
         "jest": "^30.5.2",
         "ts-jest": "^29.1.0",
         "typescript": "^5.6.3"
